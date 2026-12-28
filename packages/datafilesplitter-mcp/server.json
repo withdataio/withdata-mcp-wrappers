@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.withdataio/datafilesplitter-mcp",
+  "title": "DataFileSplitter MCP",
+  "description": "MCP stdio proxy for Withdata DataFileSplitter: starts the locally installed DataFileSplitterCmd mcp server.",
+  "repository": {
+    "url": "https://github.com/withdataio/withdata-mcp-wrappers",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@withdata/datafilesplitter-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

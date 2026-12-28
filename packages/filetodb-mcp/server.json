@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.withdataio/filetodb-mcp",
+  "title": "FileToDB MCP",
+  "description": "MCP stdio proxy for Withdata FileToDB: starts the locally installed FileToDBCmd mcp server.",
+  "repository": {
+    "url": "https://github.com/withdataio/withdata-mcp-wrappers",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@withdata/filetodb-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

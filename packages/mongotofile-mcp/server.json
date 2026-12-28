@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.withdataio/mongotofile-mcp",
+  "title": "MongoToFile MCP",
+  "description": "MCP stdio proxy for Withdata MongoToFile: starts the locally installed MongoToFileCmd mcp server.",
+  "repository": {
+    "url": "https://github.com/withdataio/withdata-mcp-wrappers",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@withdata/mongotofile-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

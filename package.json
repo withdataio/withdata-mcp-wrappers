@@ -1,0 +1,13 @@
+{
+  "name": "withdata-mcp-wrappers",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Generated thin MCP npm wrappers for Withdata desktop applications.",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "node --test packages/*/test/*.test.js"
+  }
+}

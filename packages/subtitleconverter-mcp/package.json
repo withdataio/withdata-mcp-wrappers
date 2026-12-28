@@ -1,0 +1,45 @@
+{
+  "name": "@withdata/subtitleconverter-mcp",
+  "version": "0.1.0",
+  "description": "MCP stdio proxy for Withdata SubtitleConverter: starts the locally installed SubtitleConverterCmd mcp server.",
+  "type": "module",
+  "bin": {
+    "subtitleconverter-mcp": "src/index.js"
+  },
+  "files": [
+    "src/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/withdataio/withdata-mcp-wrappers.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "mcp-client",
+    "claude-desktop",
+    "cursor",
+    "cline",
+    "ai-agent",
+    "withdata",
+    "subtitle-converter",
+    "subtitleconverter"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "mcpName": "io.github.withdataio/subtitleconverter-mcp",
+  "homepage": "https://www.withdata.com/subtitle-converter/"
+}

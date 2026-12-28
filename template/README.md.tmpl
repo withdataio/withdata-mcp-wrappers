@@ -1,0 +1,100 @@
+# @@NPM_NAME@@
+
+MCP stdio wrapper for **Withdata @@APP@@**. It is a thin proxy: it finds the locally installed `@@BINARY@@` application console executable and starts `@@BINARY@@ mcp`, forwarding the MCP protocol over stdio.
+
+No tools are duplicated in this package. `tools/list`, tool schemas and results all come from the installed `@@APP@@` app, so the wrapper stays in sync with the application.
+
+## Requirements
+
+- Node.js 18 or newer (only for the `npx` wrapper method)
+- **Withdata @@APP@@** installed locally with its console executable `@@BINARY@@`
+
+## Install the application
+
+- Product page: @@PRODUCT_URL@@
+- Download page: @@DOWNLOAD_URL@@
+- Portable package page: @@PORTABLE_URL@@
+
+Portable one-line install:
+
+**Windows (PowerShell):**
+```powershell
+@@INSTALL_PS1@@
+```
+
+**Linux / macOS:**
+```sh
+@@INSTALL_SH@@
+```
+
+After installing, verify that the console executable is available:
+
+```sh
+@@BINARY@@ --version
+```
+
+## MCP client configuration
+
+Use **one** of the two options below. Do not register both the built-in server and the npx wrapper for the same application in one client — both expose the same tools and would duplicate them.
+
+### Option A — built-in MCP (no Node required)
+
+```json
+{
+  "mcpServers": {
+    "@@APP_LOWER@@": {
+      "command": "@@BINARY@@",
+      "args": ["mcp"]
+    }
+  }
+}
+```
+
+### Option B — npx wrapper
+
+```json
+{
+  "mcpServers": {
+    "@@APP_LOWER@@": {
+      "command": "npx",
+      "args": ["-y", "@@NPM_NAME@@"]
+    }
+  }
+}
+```
+
+## How it works
+
+1. Resolves `@@BINARY@@` from `@@ENV_VAR@@`, `PATH`, and the common Windows, Linux and macOS install locations.
+2. Starts `@@BINARY@@ mcp` without going through a shell.
+3. Forwards stdin/stdout/stderr directly and passes the child exit code back unchanged.
+4. If the application is not installed, prints installation instructions to stderr. In an MCP client it exposes a single diagnostic `version` tool whose call returns `isError: true` with the installation instructions.
+
+The wrapper does not upload files or make network requests. Business operations are executed by the locally installed `@@APP@@` application.
+
+## Custom install path
+
+If `@@BINARY@@` is not on `PATH` or in a standard install directory, set:
+
+Linux / macOS:
+
+```sh
+@@ENV_VAR@@=/full/path/to/@@BINARY@@
+```
+
+Windows PowerShell:
+
+```powershell
+$env:@@ENV_VAR@@ = "C:\full\path\to\@@BINARY@@.exe"
+```
+
+## Troubleshooting
+
+- **`@@BINARY@@ was not found`**: install the application first, or set `@@ENV_VAR@@`.
+- **Client starts but tools are missing**: check the MCP client's server logs; make sure `@@BINARY@@ mcp` works directly in a terminal.
+- **Duplicate tools**: remove one of the two MCP entries (built-in vs npx wrapper) for this app.
+- **Corporate proxy / offline machine**: the npx wrapper itself is downloaded from npm; after installation the actual work happens locally.
+
+## License
+
+MIT for this wrapper. Withdata @@APP@@ is commercial software with its own license/trial terms.

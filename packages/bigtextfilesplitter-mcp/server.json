@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.withdataio/bigtextfilesplitter-mcp",
+  "title": "BigTextFileSplitter MCP",
+  "description": "MCP stdio proxy for Withdata BigTextFileSplitter: starts the locally installed BigTextFileSplitterCmd mcp server.",
+  "repository": {
+    "url": "https://github.com/withdataio/withdata-mcp-wrappers",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@withdata/bigtextfilesplitter-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
