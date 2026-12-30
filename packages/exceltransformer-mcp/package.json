@@ -1,7 +1,7 @@
 {
   "name": "@withdata/exceltransformer-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata ExcelDataTransformer: starts the locally installed ExcelDataTransformerCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata ExcelDataTransformer: starts ExcelDataTransformerCmd mcp.",
   "type": "module",
   "bin": {
     "exceltransformer-mcp": "src/index.js"

@@ -1,7 +1,7 @@
 {
   "name": "@withdata/dbtomongo-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata DBToMongo: starts the locally installed DBToMongoCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata DBToMongo: starts DBToMongoCmd mcp.",
   "type": "module",
   "bin": {
     "dbtomongo-mcp": "src/index.js"

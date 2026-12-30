@@ -1,7 +1,7 @@
 {
   "name": "@withdata/sqldumpsplitter-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata SQLDumpSplitter: starts the locally installed SQLDumpSplitterCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata SQLDumpSplitter: starts SQLDumpSplitterCmd mcp.",
   "type": "module",
   "bin": {
     "sqldumpsplitter-mcp": "src/index.js"

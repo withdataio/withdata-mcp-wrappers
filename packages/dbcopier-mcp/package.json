@@ -1,7 +1,7 @@
 {
   "name": "@withdata/dbcopier-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata DBCopier: starts the locally installed DBCopierCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata DBCopier: starts DBCopierCmd mcp.",
   "type": "module",
   "bin": {
     "dbcopier-mcp": "src/index.js"

@@ -1,7 +1,7 @@
 {
   "name": "@withdata/filetomongo-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata FileToMongo: starts the locally installed FileToMongoCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata FileToMongo: starts FileToMongoCmd mcp.",
   "type": "module",
   "bin": {
     "filetomongo-mcp": "src/index.js"

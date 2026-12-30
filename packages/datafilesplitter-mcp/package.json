@@ -1,7 +1,7 @@
 {
   "name": "@withdata/datafilesplitter-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata DataFileSplitter: starts the locally installed DataFileSplitterCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata DataFileSplitter: starts DataFileSplitterCmd mcp.",
   "type": "module",
   "bin": {
     "datafilesplitter-mcp": "src/index.js"

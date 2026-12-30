@@ -1,7 +1,7 @@
 {
   "name": "@withdata/filetodb-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata FileToDB: starts the locally installed FileToDBCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata FileToDB: starts FileToDBCmd mcp.",
   "type": "module",
   "bin": {
     "filetodb-mcp": "src/index.js"

@@ -1,7 +1,7 @@
 {
   "name": "@withdata/textmerger-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata TextMerger: starts the locally installed TextMergerCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata TextMerger: starts TextMergerCmd mcp.",
   "type": "module",
   "bin": {
     "textmerger-mcp": "src/index.js"

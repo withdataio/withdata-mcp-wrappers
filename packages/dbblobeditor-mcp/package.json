@@ -1,7 +1,7 @@
 {
   "name": "@withdata/dbblobeditor-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata DBBlobEditor: starts the locally installed DBBlobEditorCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata DBBlobEditor: starts DBBlobEditorCmd mcp.",
   "type": "module",
   "bin": {
     "dbblobeditor-mcp": "src/index.js"

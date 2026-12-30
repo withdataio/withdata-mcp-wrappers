@@ -1,7 +1,7 @@
 {
   "name": "@withdata/mongotofile-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata MongoToFile: starts the locally installed MongoToFileCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata MongoToFile: starts MongoToFileCmd mcp.",
   "type": "module",
   "bin": {
     "mongotofile-mcp": "src/index.js"

@@ -1,7 +1,7 @@
 {
   "name": "@withdata/dbtofile-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata DBToFile: starts the locally installed DBToFileCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata DBToFile: starts DBToFileCmd mcp.",
   "type": "module",
   "bin": {
     "dbtofile-mcp": "src/index.js"

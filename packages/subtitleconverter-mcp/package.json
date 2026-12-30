@@ -1,7 +1,7 @@
 {
   "name": "@withdata/subtitleconverter-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata SubtitleConverter: starts the locally installed SubtitleConverterCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata SubtitleConverter: starts SubtitleConverterCmd mcp.",
   "type": "module",
   "bin": {
     "subtitleconverter-mcp": "src/index.js"

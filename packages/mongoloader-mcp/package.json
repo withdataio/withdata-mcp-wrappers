@@ -1,7 +1,7 @@
 {
   "name": "@withdata/mongoloader-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata MongoLoader: starts the locally installed MongoLoaderCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata MongoLoader: starts MongoLoaderCmd mcp.",
   "type": "module",
   "bin": {
     "mongoloader-mcp": "src/index.js"

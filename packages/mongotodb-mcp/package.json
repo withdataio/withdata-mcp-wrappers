@@ -1,7 +1,7 @@
 {
   "name": "@withdata/mongotodb-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata MongoToDB: starts the locally installed MongoToDBCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata MongoToDB: starts MongoToDBCmd mcp.",
   "type": "module",
   "bin": {
     "mongotodb-mcp": "src/index.js"

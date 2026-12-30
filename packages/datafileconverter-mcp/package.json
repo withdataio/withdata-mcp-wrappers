@@ -1,7 +1,7 @@
 {
   "name": "@withdata/datafileconverter-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata DataFileConverter: starts the locally installed DataFileConverterCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata DataFileConverter: starts DataFileConverterCmd mcp.",
   "type": "module",
   "bin": {
     "datafileconverter-mcp": "src/index.js"

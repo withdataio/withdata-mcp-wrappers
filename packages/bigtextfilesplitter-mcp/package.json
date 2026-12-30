@@ -1,7 +1,7 @@
 {
   "name": "@withdata/bigtextfilesplitter-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata BigTextFileSplitter: starts the locally installed BigTextFileSplitterCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata BigTextFileSplitter: starts BigTextFileSplitterCmd mcp.",
   "type": "module",
   "bin": {
     "bigtextfilesplitter-mcp": "src/index.js"

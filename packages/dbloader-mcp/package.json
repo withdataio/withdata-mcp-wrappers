@@ -1,7 +1,7 @@
 {
   "name": "@withdata/dbloader-mcp",
   "version": "0.1.0",
-  "description": "MCP stdio proxy for Withdata DBLoader: starts the locally installed DBLoaderCmd mcp server.",
+  "description": "MCP stdio proxy for Withdata DBLoader: starts DBLoaderCmd mcp.",
   "type": "module",
   "bin": {
     "dbloader-mcp": "src/index.js"
